@@ -1,0 +1,146 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1786488254
+<< error_p >>
+rect -29 191 29 197
+rect -29 157 -17 191
+rect -29 151 29 157
+<< pwell >>
+rect -201 -319 201 319
+<< nmos >>
+rect -15 -181 15 119
+<< ndiff >>
+rect -73 88 -15 119
+rect -73 54 -61 88
+rect -27 54 -15 88
+rect -73 20 -15 54
+rect -73 -14 -61 20
+rect -27 -14 -15 20
+rect -73 -48 -15 -14
+rect -73 -82 -61 -48
+rect -27 -82 -15 -48
+rect -73 -116 -15 -82
+rect -73 -150 -61 -116
+rect -27 -150 -15 -116
+rect -73 -181 -15 -150
+rect 15 88 73 119
+rect 15 54 27 88
+rect 61 54 73 88
+rect 15 20 73 54
+rect 15 -14 27 20
+rect 61 -14 73 20
+rect 15 -48 73 -14
+rect 15 -82 27 -48
+rect 61 -82 73 -48
+rect 15 -116 73 -82
+rect 15 -150 27 -116
+rect 61 -150 73 -116
+rect 15 -181 73 -150
+<< ndiffc >>
+rect -61 54 -27 88
+rect -61 -14 -27 20
+rect -61 -82 -27 -48
+rect -61 -150 -27 -116
+rect 27 54 61 88
+rect 27 -14 61 20
+rect 27 -82 61 -48
+rect 27 -150 61 -116
+<< psubdiff >>
+rect -175 259 175 293
+rect -175 -259 -141 259
+rect 141 -259 175 259
+rect -175 -293 -51 -259
+rect -17 -293 17 -259
+rect 51 -293 175 -259
+<< psubdiffcont >>
+rect -51 -293 -17 -259
+rect 17 -293 51 -259
+<< poly >>
+rect -33 191 33 207
+rect -33 157 -17 191
+rect 17 157 33 191
+rect -33 141 33 157
+rect -15 119 15 141
+rect -15 -207 15 -181
+<< polycont >>
+rect -17 157 17 191
+<< locali >>
+rect -175 259 175 293
+rect -175 -259 -141 259
+rect -33 157 -17 191
+rect 17 157 33 191
+rect -61 94 -27 123
+rect -61 22 -27 54
+rect -61 -48 -27 -14
+rect -61 -116 -27 -84
+rect -61 -185 -27 -156
+rect 27 94 61 123
+rect 27 22 61 54
+rect 27 -48 61 -14
+rect 27 -116 61 -84
+rect 27 -185 61 -156
+rect 141 -259 175 259
+rect -175 -293 -51 -259
+rect -17 -293 17 -259
+rect 51 -293 175 -259
+<< viali >>
+rect -17 157 17 191
+rect -61 88 -27 94
+rect -61 60 -27 88
+rect -61 20 -27 22
+rect -61 -12 -27 20
+rect -61 -82 -27 -50
+rect -61 -84 -27 -82
+rect -61 -150 -27 -122
+rect -61 -156 -27 -150
+rect 27 88 61 94
+rect 27 60 61 88
+rect 27 20 61 22
+rect 27 -12 61 20
+rect 27 -82 61 -50
+rect 27 -84 61 -82
+rect 27 -150 61 -122
+rect 27 -156 61 -150
+<< metal1 >>
+rect -29 191 29 197
+rect -29 157 -17 191
+rect 17 157 29 191
+rect -29 151 29 157
+rect -67 94 -21 119
+rect -67 60 -61 94
+rect -27 60 -21 94
+rect -67 22 -21 60
+rect -67 -12 -61 22
+rect -27 -12 -21 22
+rect -67 -50 -21 -12
+rect -67 -84 -61 -50
+rect -27 -84 -21 -50
+rect -67 -122 -21 -84
+rect -67 -156 -61 -122
+rect -27 -156 -21 -122
+rect -67 -181 -21 -156
+rect 21 94 67 119
+rect 21 60 27 94
+rect 61 60 67 94
+rect 21 22 67 60
+rect 21 -12 27 22
+rect 61 -12 67 22
+rect 21 -50 67 -12
+rect 21 -84 27 -50
+rect 61 -84 67 -50
+rect 21 -122 67 -84
+rect 21 -156 27 -122
+rect 61 -156 67 -122
+rect 21 -181 67 -156
+<< labels >>
+rlabel locali s 0 -276 0 -276 4 B
+rlabel locali s -44 -31 -44 -31 4 D
+rlabel locali s 44 -31 44 -31 4 S
+rlabel locali s 0 174 0 174 4 G
+<< properties >>
+string FIXED_BBOX -158 -276 158 276
+string GDS_END 22454
+string GDS_FILE ../gds/tx_driver.gds
+string GDS_START 19482
+<< end >>

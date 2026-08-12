@@ -1,0 +1,84 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1786488254
+<< error_p >>
+rect -29 83 29 89
+rect -29 49 -17 83
+rect -29 43 29 49
+<< pwell >>
+rect -201 -211 201 211
+<< nmos >>
+rect -15 -73 15 11
+<< ndiff >>
+rect -73 -14 -15 11
+rect -73 -48 -61 -14
+rect -27 -48 -15 -14
+rect -73 -73 -15 -48
+rect 15 -14 73 11
+rect 15 -48 27 -14
+rect 61 -48 73 -14
+rect 15 -73 73 -48
+<< ndiffc >>
+rect -61 -48 -27 -14
+rect 27 -48 61 -14
+<< psubdiff >>
+rect -175 151 175 185
+rect -175 -151 -141 151
+rect 141 -151 175 151
+rect -175 -185 -51 -151
+rect -17 -185 17 -151
+rect 51 -185 175 -151
+<< psubdiffcont >>
+rect -51 -185 -17 -151
+rect 17 -185 51 -151
+<< poly >>
+rect -33 83 33 99
+rect -33 49 -17 83
+rect 17 49 33 83
+rect -33 33 33 49
+rect -15 11 15 33
+rect -15 -99 15 -73
+<< polycont >>
+rect -17 49 17 83
+<< locali >>
+rect -175 151 175 185
+rect -175 -151 -141 151
+rect -33 49 -17 83
+rect 17 49 33 83
+rect -61 -14 -27 15
+rect -61 -77 -27 -48
+rect 27 -14 61 15
+rect 27 -77 61 -48
+rect 141 -151 175 151
+rect -175 -185 -51 -151
+rect -17 -185 17 -151
+rect 51 -185 175 -151
+<< viali >>
+rect -17 49 17 83
+rect -61 -48 -27 -14
+rect 27 -48 61 -14
+<< metal1 >>
+rect -29 83 29 89
+rect -29 49 -17 83
+rect 17 49 29 83
+rect -29 43 29 49
+rect -67 -14 -21 11
+rect -67 -48 -61 -14
+rect -27 -48 -21 -14
+rect -67 -73 -21 -48
+rect 21 -14 67 11
+rect 21 -48 27 -14
+rect 61 -48 67 -14
+rect 21 -73 67 -48
+<< labels >>
+rlabel locali s 0 -168 0 -168 4 B
+rlabel locali s -44 -31 -44 -31 4 D
+rlabel locali s 44 -31 44 -31 4 S
+rlabel locali s 0 66 0 66 4 G
+<< properties >>
+string FIXED_BBOX -158 -168 158 168
+string GDS_END 24720
+string GDS_FILE ../gds/tx_driver.gds
+string GDS_START 22516
+<< end >>
