@@ -1,7 +1,7 @@
 magic
 tech sky130A
 magscale 1 2
-timestamp 1786488254
+timestamp 1786584577
 << nwell >>
 rect -38 261 2154 582
 << pwell >>
@@ -927,8 +927,8 @@ port 5 nsew
 rlabel comment s 0 0 0 0 4 dfrtp_4
 << properties >>
 string FIXED_BBOX 0 0 2116 544
-string GDS_END 91480
+string GDS_END 196934
 string GDS_FILE ../gds/serdes_digital.gds
-string GDS_START 73688
+string GDS_START 179142
 string path 9.660 0.000 10.120 0.000 
 << end >>
