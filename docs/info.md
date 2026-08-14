@@ -10,21 +10,22 @@ A complete UCIe-inspired serial link — transmitter, channel driver, receiver
 front-end, and clock recovery — in one 1x2 tile, with a built-in self test so
 the chip can prove itself with three switches and four LEDs.
 
-**Digital core** (hardened macro, 1918 cells): a PRBS-7 generator feeds an
-8b/10b encoder and a 10:1 serializer to produce a 22.2 Mbps serial stream. On
-the receive side, a 3x-oversampling elastic CDR recovers the bit clock
-(tolerant to ±2000 ppm frequency offset and 0.35 UI jitter), a word aligner
-finds 8b/10b comma symbols, a 1:10 deserializer and decoder restore bytes, and
-a PRBS-7 checker counts errors. All timing derives from one 66.5 MHz input
-clock divided into a ratio-locked 1:3:30 family (sample / bit / parallel-word
-clocks), so the whole link runs from a single oscillator. The link is
-self-training: while the receiver is un-aligned the transmitter sends K28.5
-comma idles; once alignment locks, PRBS data flows automatically, and if lock
-is ever lost the training idles resume on their own.
+**Digital core** (hardened macro: 1582 logic cells, 246 flip-flops, 155 x 190
+um at 76.6% utilization): a PRBS-7 generator feeds an 8b/10b encoder and a
+10:1 serializer to produce a 22.2 Mbps serial stream. On the receive side, a
+3x-oversampling elastic CDR recovers the bit clock (tolerant to ±2000 ppm
+frequency offset and 0.35 UI jitter), a word aligner finds 8b/10b comma
+symbols, a 1:10 deserializer and decoder restore bytes, and a PRBS-7 checker
+counts errors. All timing derives from one 66.5 MHz input clock divided into
+a ratio-locked 1:3:30 family (sample / bit / parallel-word clocks), so the
+whole link runs from a single oscillator. The link is self-training: while
+the receiver is un-aligned the transmitter sends K28.5 comma idles; once
+alignment locks, PRBS data flows automatically, and if lock is ever lost the
+training idles resume on their own.
 
 **Analog cells** (full-custom, hand-drawn): the serial stream leaves the chip
-through a 4-stage tapered CMOS pad driver on ua[0] (post-layout: 1.66 ns rise
-/ 1.03 ns fall into 5 pF, 93 uA average at speed) and re-enters through a
+through a 4-stage tapered CMOS pad driver on ua[0] (post-layout: 1.66 ns rise,
+1.03 ns fall into 5 pF, 93 uA average at speed) and re-enters through a
 Schmitt-trigger slicer on ua[1] (post-layout thresholds VT+ = 1.215 V,
 VT- = 0.594 V — 0.62 V of hysteresis armor against channel noise, with
 187/210 ps propagation delay). Both cells were verified through four
@@ -44,7 +45,7 @@ release reset. Then:
    uo[7:4] + uio[7:0] stays at zero.
 
 2. **Full analog loopback:** connect ua[0] to ua[1] through a series resistor
-   (~50 R) on the breakout. Set ui[2:0] = 011 (loopback bit LOW so the serial
+   (~50 Ω) on the breakout. Set ui[2:0] = 011 (loopback bit LOW so the serial
    stream routes through the analog pins). The link self-trains: comma idles
    stream from the driver, the slicer squares them up, the CDR locks, the
    aligner finds the commas, and PRBS traffic starts — same three lock LEDs
@@ -56,7 +57,7 @@ release reset. Then:
 
 ## External hardware
 
-One jumper wire and one ~50 R series resistor from ua[0] to ua[1] on the
+One jumper wire and one ~50 Ω series resistor from ua[0] to ua[1] on the
 analog breakout (test 2). Optionally an oscilloscope on ua[0] to see the
 22.2 Mbps 8b/10b eye — edges are ~1-1.7 ns into 5 pF. Nothing else: the
 self-test is entirely on-chip.
@@ -82,3 +83,4 @@ self-test is entirely on-chip.
 | line rate                    | 22.2 Mbps (66.5 MHz / 3) |
 | coding                       | 8b/10b, PRBS-7 BIST |
 | CDR tolerance                | ±2000 ppm, 0.35 UI jitter |
+| digital timing               | 0 violations, 9 corners (setup slack +2.9 ns ss) |
