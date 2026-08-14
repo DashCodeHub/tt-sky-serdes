@@ -23,27 +23,27 @@ node "B" 5847 480.42 949 221 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
 node "A" 5875 491.182 121 221 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 145428 8344 0 0 25360 1348 0 0 0 0 0 0 0 0 0 0 0 0
 node "VPB" 4581 1490.72 29 527 nw 0 0 0 0 496908 3738 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 substrate "VNB" 0 0 29 -17 pw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-cap "A" "VPB" 247.191
-cap "a_27_297#" "A" 421.643
-cap "a_27_297#" "VPB" 32.4154
-cap "A" "VPWR" 159.61
-cap "VPWR" "VPB" 132.293
-cap "A" "B" 63.7756
-cap "a_27_297#" "VPWR" 1123.14
-cap "VPB" "B" 246.859
-cap "a_27_297#" "B" 123.041
-cap "A" "VGND" 120.249
-cap "VPB" "VGND" 10.296
-cap "A" "Y" 375.704
+cap "VPWR" "A" 159.61
 cap "a_27_297#" "VGND" 29.0915
-cap "VPB" "Y" 19.6844
-cap "VPWR" "B" 67.9373
+cap "B" "VPB" 246.859
+cap "B" "Y" 745.396
+cap "Y" "VPB" 19.6844
+cap "B" "VPWR" 67.9373
+cap "VPWR" "VPB" 132.293
+cap "Y" "VPWR" 47.8011
+cap "a_27_297#" "A" 421.643
+cap "a_27_297#" "B" 123.041
+cap "a_27_297#" "VPB" 32.4154
 cap "a_27_297#" "Y" 514.966
-cap "VPWR" "VGND" 143.561
-cap "VGND" "B" 116.971
-cap "VPWR" "Y" 47.8011
-cap "Y" "B" 745.396
-cap "VGND" "Y" 1077.87
+cap "a_27_297#" "VPWR" 1123.14
+cap "VGND" "A" 120.249
+cap "B" "VGND" 116.971
+cap "VGND" "VPB" 10.296
+cap "Y" "VGND" 1077.87
+cap "VGND" "VPWR" 143.561
+cap "B" "A" 63.7756
+cap "VPB" "A" 247.191
+cap "Y" "A" 375.704
 device msubckt sky130_fd_pr__nfet_01v8 1343 47 1344 48 l=30 w=130 "VNB" "B" 60 0 "Y" 130 3510,184 "VGND" 130 6760,364
 device msubckt sky130_fd_pr__nfet_01v8 1259 47 1260 48 l=30 w=130 "VNB" "B" 60 0 "VGND" 130 3510,184 "Y" 130 3510,184
 device msubckt sky130_fd_pr__nfet_01v8 1175 47 1176 48 l=30 w=130 "VNB" "B" 60 0 "Y" 130 3510,184 "VGND" 130 3510,184
