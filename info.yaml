@@ -55,12 +55,12 @@ pinout:
   uio[7]: "prbs_err_cnt[11] (output)"
 
   # Analog pins - make sure to also set "analog_pins" above, else the pins won't be connected
-ua[0]: "TX driver output (22.2 Mbps serial, drive to ua[1] via ~50R)"
-ua[1]: "RX slicer input (Schmitt trigger, 0.62 V hysteresis)"
-ua[2]: ""
-ua[3]: ""
-ua[4]: ""
-ua[5]: ""
+  ua[0]: "TX driver output (22.2 Mbps serial, drive to ua[1] via ~50R)"
+  ua[1]: "RX slicer input (Schmitt trigger, 0.62 V hysteresis)"
+  ua[2]: ""
+  ua[3]: ""
+  ua[4]: ""
+  ua[5]: ""
 
 # Do not change!
 yaml_version: 6
