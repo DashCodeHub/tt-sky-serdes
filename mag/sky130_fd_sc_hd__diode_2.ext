@@ -26,10 +26,10 @@ node "VPWR" 70 127.718 29 527 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 node "DIODE" 38 183.985 121 85 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 66300 1184 0 0 0 0 0 0 0 0 0 0 0 0
 node "VPB" 1173 250.38 29 527 nw 0 0 0 0 83460 1162 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 substrate "VNB" 0 0 29 -17 pw 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-cap "DIODE" "VGND" 107.068
-cap "VPB" "VGND" 3.16101
-cap "VPB" "DIODE" 46.6769
-cap "VPWR" "VGND" 17.9495
-cap "VPWR" "DIODE" 105.447
 cap "VPB" "VPWR" 23.81
+cap "VPWR" "VGND" 17.9495
+cap "VPB" "VGND" 3.16101
+cap "VPWR" "DIODE" 105.447
+cap "VPB" "DIODE" 46.6769
+cap "VGND" "DIODE" 107.068
 device msubckt sky130_fd_pr__diode_pw2nd_05v5 31 39 32 40 a=17388 p=528 "None" "DIODE" 544 0 "VNB" 0 0

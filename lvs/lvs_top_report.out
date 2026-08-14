@@ -2481,7 +2481,7 @@ uio_oe[7]                                  |uio_oe[7]
 uio_oe[6]                                  |uio_oe[6]                                  
 ui_in[0]                                   |ui_in[0]                                   
 rst_n                                      |rst_n                                      
-VGND                                       |VGND                                       
+sub                                        |VGND **Mismatch**                          
 VPWR                                       |VPWR                                       
 ena                                        |ena                                        
 ui_in[3]                                   |ui_in[3]                                   
@@ -2498,7 +2498,7 @@ uio_in[5]                                  |uio_in[5]
 uio_in[6]                                  |uio_in[6]                                  
 uio_in[7]                                  |uio_in[7]                                  
 ---------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
+Cell pin lists for serdes_digital and serdes_digital altered to match.
 Device classes serdes_digital and serdes_digital are equivalent.
 
 Cell tt_um_serdes_ephotonics (0) disconnected node: ua[2]
